@@ -1,0 +1,84 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f8fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+  padding-top: 40px;
+  color: #14171a;
+}
+
+.tweet {
+  background: white;
+  width: 350px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 16px 20px;
+  transition: 0.2s ease;
+}
+
+.tweet:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.tweet p {
+  font-size: 16px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.like {
+  cursor: pointer;
+  font-size: 20px;
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 12px;
+  transition: transform 0.15s ease;
+}
+
+.like:hover {
+  transform: scale(1.2);
+}
+
+.comment-section {
+  border-top: 1px solid #e6ecf0;
+  padding-top: 10px;
+}
+
+.comment-section input {
+  width: 70%;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccd6dd;
+  outline: none;
+  font-size: 14px;
+}
+
+.comment-section button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  background-color: #1da1f2;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.comment-section button:hover {
+  background-color: #0d8de1;
+}
+
+.comments {
+  margin-top: 10px;
+}
+
+.comments p {
+  background: #f0f8ff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
